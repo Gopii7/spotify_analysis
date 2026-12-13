@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="900" height="110" role="img" aria-label="Tamil Music Intelligence Acoustic Spectrum">
+  <defs>
+    <linearGradient id="specGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16D68A" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#00C9D8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#16D68A" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="110" rx="14" fill="#101720" stroke="#263442" stroke-width="1"/>
+  <path d="M0,55 Q75,18 150,55 T300,55 T450,55 T600,55 T750,55 T900,55" fill="none" stroke="url(#specGrad)" stroke-width="2.6"/>
+  <path d="M0,55 Q75,92 150,55 T300,55 T450,55 T600,55 T750,55 T900,55" fill="none" stroke="#00C9D8" stroke-opacity="0.32" stroke-width="1.8"/>
+  <path d="M0,55 Q45,35 90,55 T180,55 T270,55 T360,55 T450,55 T540,55 T630,55 T720,55 T810,55 T900,55" fill="none" stroke="#16D68A" stroke-opacity="0.22" stroke-width="1.4"/>
+</svg>

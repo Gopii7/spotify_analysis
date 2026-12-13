@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 120" width="800" height="120" role="img" aria-label="Abstract Soundwave Visualization">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1DB954" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1DB954" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="120" rx="14" fill="#16191F"/>
+  <path d="M0,60 Q60,15 120,60 T240,60 T360,60 T480,60 T600,60 T720,60 T800,60" fill="none" stroke="url(#waveGrad)" stroke-width="3"/>
+  <path d="M0,60 Q60,95 120,60 T240,60 T360,60 T480,60 T600,60 T720,60 T800,60" fill="none" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M0,60 Q40,35 80,60 T160,60 T240,60 T320,60 T400,60 T480,60 T560,60 T640,60 T720,60 T800,60" fill="none" stroke="#1DB954" stroke-opacity="0.28" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,354 @@
+/* GOPI - TAMIL MUSIC INTELLIGENCE | Premium Dark Design System */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Tamil:wght@400;600;700&display=swap');
+
+:root {
+    --bg-primary: #080B10;
+    --bg-secondary: #101720;
+    --bg-card: #151F29;
+    --bg-card-hover: #1A2734;
+    --accent-emerald: #16D68A;
+    --accent-cyan: #00C9D8;
+    --text-primary: #FFFFFF;
+    --text-secondary: #A7B0BA;
+    --border-color: #263442;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', 'Noto Sans Tamil', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.stApp {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+.block-container {
+    padding-top: 3.6rem;
+    padding-bottom: 2.5rem;
+    max-width: 1440px;
+}
+
+header[data-testid="stHeader"] {
+    background-color: rgba(8, 11, 16, 0.85);
+    backdrop-filter: blur(8px);
+}
+
+/* Sidebar Shell */
+section[data-testid="stSidebar"] {
+    background-color: var(--bg-secondary);
+    border-right: 1px solid var(--border-color);
+}
+
+section[data-testid="stSidebar"] [data-testid="stSidebarNavLink"] {
+    border-radius: 10px;
+    margin: 2px 6px;
+    padding: 0.45rem 0.75rem;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+section[data-testid="stSidebar"] [data-testid="stSidebarNavLink"][aria-current="page"] {
+    background: linear-gradient(90deg, rgba(22, 214, 138, 0.16) 0%, rgba(0, 201, 216, 0.08) 100%);
+    border-left: 3px solid var(--accent-emerald);
+    color: var(--text-primary) !important;
+}
+
+/* Sidebar Brand Card */
+.gopi-brand-box {
+    background: linear-gradient(135deg, #101720 0%, #151F29 100%);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 0.75rem 0.9rem;
+    margin-bottom: 0.75rem;
+}
+
+.gopi-brand-name {
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--accent-emerald);
+    margin: 0;
+}
+
+.gopi-brand-sub {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    letter-spacing: 0.04em;
+    margin-top: 2px;
+}
+
+.gopi-brand-tag {
+    font-size: 0.72rem;
+    color: var(--text-secondary);
+    margin-top: 4px;
+}
+
+/* Top Navigation Bar */
+.top-nav-shell {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 0.85rem 1.2rem;
+    margin-bottom: 1.15rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.top-nav-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.top-nav-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+
+.nav-pill {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    padding: 0.28rem 0.75rem;
+    font-size: 0.76rem;
+    color: var(--text-secondary);
+    font-family: 'JetBrains Mono', 'Inter', sans-serif;
+}
+
+.nav-pill-accent {
+    border-color: rgba(22, 214, 138, 0.45);
+    color: var(--accent-emerald);
+}
+
+/* Hero Banner */
+.gopi-hero {
+    background: linear-gradient(135deg, #101720 0%, #0E221D 55%, #0D1E26 100%);
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--accent-emerald);
+    border-radius: 16px;
+    padding: 1.5rem 1.85rem;
+    margin-bottom: 1.25rem;
+}
+
+.gopi-hero-title {
+    font-size: 1.9rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.gopi-hero-accent {
+    background: linear-gradient(90deg, #16D68A 0%, #00C9D8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.gopi-hero-desc {
+    color: var(--text-secondary);
+    font-size: 0.96rem;
+    margin-top: 0.4rem;
+    max-width: 780px;
+    line-height: 1.5;
+}
+
+/* KPI Cards */
+.kpi-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 1rem 1.15rem;
+    margin-bottom: 0.75rem;
+    min-height: 112px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.kpi-card:hover {
+    border-color: var(--accent-emerald);
+    background: var(--bg-card-hover);
+}
+
+.kpi-label {
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--text-secondary);
+    margin-bottom: 0.35rem;
+}
+
+.kpi-value {
+    font-size: clamp(1.25rem, 1.6vw, 1.65rem);
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.15;
+    white-space: nowrap;
+    font-family: 'Inter', 'Noto Sans Tamil', sans-serif;
+}
+
+.kpi-delta {
+    font-size: 0.75rem;
+    color: var(--accent-cyan);
+    margin-top: 0.35rem;
+}
+
+/* Chart Container & Section Cards */
+.section-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 1.15rem 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.chart-header {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.chart-sub {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.6rem;
+}
+
+/* Song Card */
+.song-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 1rem 1.1rem;
+    margin-bottom: 0.85rem;
+    display: flex;
+    gap: 0.95rem;
+    align-items: flex-start;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.song-card:hover {
+    border-color: var(--accent-emerald);
+    background: var(--bg-card-hover);
+}
+
+.song-art {
+    width: 54px;
+    height: 54px;
+    min-width: 54px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: #080B10;
+    background: linear-gradient(135deg, #16D68A 0%, #00C9D8 100%);
+    letter-spacing: 0.04em;
+}
+
+.song-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.song-title-ta {
+    font-family: 'Noto Sans Tamil', 'Inter', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--accent-emerald);
+    margin-bottom: 2px;
+    word-break: break-word;
+}
+
+.song-title-en {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    word-break: break-word;
+}
+
+.song-meta {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-top: 4px;
+    line-height: 1.45;
+}
+
+.song-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.5rem;
+}
+
+.badge {
+    font-size: 0.71rem;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-secondary);
+    color: var(--text-secondary);
+}
+
+.badge-verified {
+    border-color: rgba(22, 214, 138, 0.45);
+    color: var(--accent-emerald);
+}
+
+.badge-synthetic {
+    border-color: rgba(0, 201, 216, 0.45);
+    color: var(--accent-cyan);
+}
+
+/* Artist Card */
+.artist-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-top: 3px solid var(--accent-emerald);
+    border-radius: 14px;
+    padding: 1rem 1.15rem;
+    margin-bottom: 0.85rem;
+}
+
+.artist-name {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.artist-sub {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-top: 2px;
+}
+
+/* Provenance Banner & Footer */
+.provenance-banner {
+    background: rgba(0, 201, 216, 0.06);
+    border: 1px solid rgba(0, 201, 216, 0.28);
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.gopi-footer {
+    margin-top: 2.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+}

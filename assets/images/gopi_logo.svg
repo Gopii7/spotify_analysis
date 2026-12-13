@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 68" width="280" height="68" role="img" aria-label="GOPI Tamil Music Intelligence Logo">
+  <defs>
+    <linearGradient id="gopiEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16D68A"/>
+      <stop offset="100%" stop-color="#00C9D8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="60" height="60" rx="14" fill="#151F29" stroke="url(#gopiEmerald)" stroke-width="2"/>
+  <rect x="15" y="34" width="5" height="18" rx="2.5" fill="#16D68A"/>
+  <rect x="24" y="21" width="5" height="31" rx="2.5" fill="#16D68A" fill-opacity="0.85"/>
+  <rect x="33" y="27" width="5" height="25" rx="2.5" fill="#00C9D8"/>
+  <rect x="42" y="16" width="5" height="36" rx="2.5" fill="#16D68A"/>
+  <circle cx="44.5" cy="12" r="2.2" fill="#00C9D8"/>
+  <text x="74" y="31" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF" letter-spacing="1.8">GOPI</text>
+  <text x="74" y="49" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" font-weight="600" fill="#16D68A" letter-spacing="0.9">TAMIL MUSIC INTELLIGENCE</text>
+</svg>
